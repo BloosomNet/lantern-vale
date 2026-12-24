@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=start" },
+  { "name": "2-sail.jpg", "query": "?shot=play" },
+  { "name": "3-map.jpg", "query": "?shot=map" },
+  { "name": "4-summit.jpg", "query": "?shot=end" }
+]
